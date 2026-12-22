@@ -1,0 +1,6 @@
+dist/
+.DS_Store
+.claude/
+# internal notes, not for the repo
+food-junction-website-scope.md
+client-questions.md

@@ -1,0 +1,20 @@
+{
+  "name": "Food Junction",
+  "cuisine": "Indian Cuisine",
+  "tagline": "A simple joy served on a plate",
+  "domain": "",
+  "timezone": "",
+  "phone": "",
+  "email": "",
+  "address": { "street": "", "city": "", "state": "", "zip": "" },
+  "mapsUrl": "",
+  "ordering": {
+    "pickup": { "name": "Clover", "url": "" },
+    "delivery": [
+      { "name": "DoorDash", "url": "" },
+      { "name": "Uber Eats", "url": "" },
+      { "name": "Grubhub", "url": "" }
+    ]
+  },
+  "social": { "Instagram": "", "Facebook": "" }
+}

@@ -1,0 +1,49 @@
+{
+  "services": [
+    { "name": "Breakfast", "days": [1, 2, 3, 4, 5], "from": 5, "to": 11 },
+    { "name": "Lunch", "days": [1, 2, 3, 4, 5], "from": 14, "to": 17 },
+    { "name": "Dinner", "days": [1, 2, 3, 4, 5], "from": 19, "to": 22 },
+    { "name": "Biryani", "days": [6], "from": 14, "to": 21 }
+  ],
+  "dishes": {
+    "butter-chicken": { "name": "Butter Chicken", "veg": false, "text": "Chicken in a smooth, buttery tomato gravy." },
+    "chicken-curry": { "name": "Chicken Curry", "veg": false, "text": "Onion, tomato and whole spices. Lunch and dinner, every weekday." },
+    "shrimp-curry": { "name": "Shrimp Curry", "veg": false, "text": "Shrimp in a spiced curry sauce, on the dinner menu every weekday." },
+    "chana-masala": { "name": "Chana Masala", "veg": true, "text": "Chickpeas in a tangy, spiced tomato gravy." },
+    "dal-makhani": { "name": "Dal Makhani", "veg": true, "text": "Black lentils, cooked slow and creamy." },
+    "mixed-vegetables": { "name": "Mixed Vegetables", "veg": true },
+    "bhindi": { "name": "Bhindi (Okra)", "veg": true },
+    "aloo-gobhi": { "name": "Aloo Gobhi", "veg": true, "gloss": "potato and cauliflower" },
+    "aloo-methi": { "name": "Aloo Methi", "veg": true, "gloss": "potato and fenugreek" },
+    "shahi-paneer": { "name": "Shahi Paneer", "veg": true, "gloss": "paneer in a rich, creamy gravy" }
+  },
+  "buffet": {
+    "price": "12.99",
+    "lunch": ["butter-chicken", "chicken-curry", "chana-masala"],
+    "dinner": ["chicken-curry", "shrimp-curry", "dal-makhani"],
+    "included": ["Rice", "Naan", "Salad", "Raita"],
+    "days": [
+      { "day": 1, "name": "Monday", "special": "mixed-vegetables", "dessert": "Rice pudding or fruit custard" },
+      { "day": 2, "name": "Tuesday", "special": "bhindi", "dessert": "Vermicelli pudding or fruit custard" },
+      { "day": 3, "name": "Wednesday", "special": "aloo-gobhi", "dessert": "Rice pudding or fruit custard" },
+      { "day": 4, "name": "Thursday", "special": "aloo-methi", "dessert": "Vermicelli pudding or fruit custard" },
+      { "day": 5, "name": "Friday", "special": "shahi-paneer", "dessert": "Rice pudding or fruit custard" }
+    ]
+  },
+  "biryani": {
+    "price": "12.99",
+    "items": [
+      { "name": "Chicken Biryani", "veg": false },
+      { "name": "Goat Biryani", "veg": false },
+      { "name": "Vegetable Biryani", "veg": true }
+    ],
+    "with": ["Salad", "Raita", "Pickle", "Papad"]
+  },
+  "lassi": { "price": "2.99", "items": ["Salty", "Mango", "Sweet"] },
+  "breakfast": [
+    { "name": "Egg wraps", "img": "egg-wrap", "items": [["Broccoli Egg Wrap", "6.99"], ["Potato Egg Wrap", "6.99"], ["Spinach Egg Wrap", "6.99"], ["Spanish Egg Wrap", "6.99"], ["Chorizo Egg Wrap", "6.99"], ["Chicken Burrito", "6.99"]] },
+    { "name": "Buns", "img": "egg-bun", "items": [["Egg & Cheese Bun", "4.99"], ["Bacon & Cheese Bun", "5.99"], ["Beef & Cheese Bun", "5.99"], ["Chicken & Cheese Bun", "5.99"]] },
+    { "name": "Pancakes", "img": "pancake-blueberry", "note": "Chocolate, blueberry or tutti frutti.", "items": [["1 pancake", "2.99"], ["2 pancakes", "5.00"]] },
+    { "name": "Toast", "img": "egg-toast", "items": [["Half Fried Egg Toast", "4.99"]] }
+  ]
+}

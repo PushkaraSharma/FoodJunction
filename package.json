@@ -1,0 +1,9 @@
+{
+  "name": "food-junction",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "release": "node build.mjs --release"
+  }
+}
